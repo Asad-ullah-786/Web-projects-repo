@@ -452,13 +452,7 @@ p {
 }
 
 .hero-visual::before {
-  position: absolute;
-  width: 90%;
-  aspect-ratio: 1;
-  content: "";
-  background: linear-gradient(145deg, rgba(109, 93, 252, 0.15), rgba(25, 198, 163, 0.12));
-  border-radius: 46% 54% 60% 40%;
-  transform: rotate(8deg);
+  display: none;
 }
 
 .hero-image {
@@ -467,8 +461,8 @@ p {
   height: auto;
   object-fit: contain;
   border: 0;
-  border-radius: 24px;
-  box-shadow: var(--shadow-lg);
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .floating-chip {
