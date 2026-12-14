@@ -612,6 +612,14 @@ p {
   box-shadow: var(--shadow-lg);
 }
 
+.profile-full {
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  background: transparent;
+  box-shadow: none;
+}
+
 .split-copy h2 {
   margin-bottom: 18px;
 }
