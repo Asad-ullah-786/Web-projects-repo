@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Courses | ASAD EDU_HUB</title>
+  <meta name="description" content="Explore structured web development courses in HTML, CSS, JavaScript, Python, React, PHP, MySQL, Node.js, and full stack development.">
+  <link rel="canonical" href="https://asad-edu-hub.netlify.app/courses.html">
+  <meta property="og:title" content="Web Development Courses">
+  <meta property="og:description" content="Search and filter practical course topics and learning paths.">
+  <meta property="og:url" content="https://asad-edu-hub.netlify.app/courses.html">
+  <meta property="og:image" content="https://asad-edu-hub.netlify.app/Portfolio.png">
+  <link rel="icon" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
+</head>
+<body>
+  <div class="page-loader" data-page-loader aria-hidden="true"><div class="loader-ring"></div></div>
+  <div data-site-header></div>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container reveal">
+        <div class="breadcrumbs"><a href="index.html">Home</a><span>/</span><span>Courses</span></div>
+        <h1>Explore the course library</h1>
+        <p>Search by topic, filter by category or level, and open a course to review outcomes, curriculum, and local progress tracking.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar reveal">
+          <div class="filter-group" role="group" aria-label="Course category filters">
+            <button class="filter-button active" type="button" data-course-filter="All">All</button>
+            <button class="filter-button" type="button" data-course-filter="HTML">HTML</button>
+            <button class="filter-button" type="button" data-course-filter="CSS">CSS</button>
+            <button class="filter-button" type="button" data-course-filter="JavaScript">JavaScript</button>
+            <button class="filter-button" type="button" data-course-filter="Python">Python</button>
+            <button class="filter-button" type="button" data-course-filter="React.js">React.js</button>
+            <button class="filter-button" type="button" data-course-filter="PHP">PHP</button>
+            <button class="filter-button" type="button" data-course-filter="MySQL">MySQL</button>
+            <button class="filter-button" type="button" data-course-filter="Node.js">Node.js</button>
+            <button class="filter-button" type="button" data-course-filter="Full Stack Development">Full Stack</button>
+            <button class="filter-button" type="button" data-course-filter="Web Development">Web Development</button>
+          </div>
+          <div class="search-field">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input type="search" placeholder="Search courses..." aria-label="Search courses" data-course-search>
+          </div>
+          <div class="search-field">
+            <select aria-label="Filter courses by level" data-level-filter>
+              <option value="All">All levels</option>
+              <option value="Beginner">Beginner</option>
+              <option value="Intermediate">Intermediate</option>
+              <option value="Advanced">Advanced</option>
+            </select>
+          </div>
+        </div>
+        <div class="course-grid" data-course-grid></div>
+      </div>
+    </section>
+
+    <section class="section section--tint">
+      <div class="container">
+        <div class="newsletter reveal">
+          <div class="newsletter-grid">
+            <div><h2>Need a learning roadmap?</h2><p>Describe your current level and goal, and request a focused learning sequence through the contact form.</p></div>
+            <div><a class="btn" href="contact.html?subject=Learning%20Roadmap">Request guidance <i class="fa-solid fa-arrow-right"></i></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
+</body>
+</html>

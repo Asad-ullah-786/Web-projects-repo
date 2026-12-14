@@ -1,0 +1,50 @@
+ASAD ULLAH
+Web Developer | Lahore, Pakistan
+Email: asadullahrajpoot101@gmail.com
+Phone: +92 322 4574772
+
+PROFILE
+Web developer focused on responsive frontend work, JavaScript interaction, React concepts,
+backend fundamentals, database-driven applications, and clear project presentation.
+
+EDUCATION
+- BSCS studies (continuing): Government Graduate College of Science, Wahdat Road, Lahore
+- ICS (2024): Board of Intermediate & Secondary Education, Lahore
+- Matriculation (2022): Board of Intermediate & Secondary Education, Lahore
+
+TECHNICAL SKILLS
+- HTML, CSS, JavaScript, Python, PHP, SQL
+- React, responsive design, DOM interaction, accessibility
+- Node.js, REST-style APIs, validation
+- MySQL, relational schema planning, CRUD queries
+- Git, GitHub, Netlify, VS Code, browser developer tools
+- Graphic design, UI/UX exploration, content writing, SEO
+
+EXPERIENCE DOCUMENTED IN EXISTING CV
+- 2+ years of web development practice
+- Graphic design
+- Quality assurance
+- Content writing
+- SEO
+- Social media management
+
+CERTIFICATIONS AND TRAINING
+- Cyber Ethical Hacking (continuing), Tecstem
+- Certificate of Merit: Office Management
+- MS Word, MS Excel, MS PowerPoint, Internet
+
+SELECTED PROJECTS
+- NeuroX AI: https://neurox-ai.netlify.app/
+- Animated Portfolio: https://asad-portfolio-786.netlify.app/
+- VEXA: https://vexa-2.netlify.app/
+- Rajput Store: https://rajput-store.netlify.app/
+- Rotating Image Gallery: https://rotating-image-gallery-3.netlify.app/
+- Heart Trail Animation: https://heart-project-3.netlify.app/
+- New Year Countdown: https://new-year-countdown-3.netlify.app/
+- Dark Mode Toggle: https://dark-mode-3.netlify.app/
+- Testimonial Slider: https://testimonial-slider-3.netlify.app/
+- Simple Calculator: https://simple-calculator-5.netlify.app/
+- Animated Search Bar: https://animated-search-bar-2.netlify.app/
+
+PORTFOLIO
+https://asad-edu-hub.netlify.app/resume.html

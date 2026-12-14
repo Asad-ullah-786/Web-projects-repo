@@ -1,80 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mastering Responsive Web Design | Asad Ullah</title>
-  <meta name="description" content="Asad Edu Hub - Empowering Learning with Innovative Solutions">
-    <meta name="keywords" content="Asad Edu Hub, Education, Learning, Courses, Online Learning">
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mastering Responsive Web Design | ASAD EDU_HUB</title>
+  <meta name="description" content="A practical guide to mobile-first responsive web design with flexible layouts, typography, images, and testing.">
+  <link rel="canonical" href="https://asad-edu-hub.netlify.app/blog/responsive-web-design">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Mastering Responsive Web Design">
+  <meta property="og:description" content="Build layouts that adapt clearly across mobile, tablet, and desktop screens.">
+  <meta property="og:url" content="https://asad-edu-hub.netlify.app/blog/responsive-web-design">
+  <meta property="og:image" content="https://asad-edu-hub.netlify.app/Portfolio.png">
   <link rel="icon" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
 </head>
 <body>
-  <section class="blog-detail container">
-    <h1>Mastering Responsive Web Design</h1>
+  <div class="page-loader" data-page-loader aria-hidden="true"><div class="loader-ring"></div></div>
+  <div data-site-header></div>
+  <main id="main-content">
+    <article class="blog-detail container">
+      <header class="article-header reveal">
+        <span class="eyebrow">Web Design</span>
+        <h1>Mastering Responsive Web Design</h1>
+        <div class="article-author">
+          <img src="asad2.jpg" alt="Asad Ullah" width="48" height="48" loading="lazy">
+          <span>By Asad Ullah · October 9, 2025 · 8 min read</span>
+        </div>
+      </header>
+      <img class="article-banner reveal" src="Portfolio.png" alt="Responsive portfolio interface" width="1200" height="750" loading="lazy">
+      <div class="article-body reveal">
+        <p>Responsive web design is the practice of creating layouts that remain clear and usable across mobile phones, tablets, laptops, and large displays. It is not only about shrinking a desktop layout; it is about choosing a structure that adapts to available space.</p>
+        <h2>Start mobile-first</h2>
+        <p>A mobile-first workflow begins with the smallest practical layout. This makes it easier to prioritize content and add complexity only when a wider screen can support it.</p>
+        <pre><code>.container {
+  width: min(100% - 28px, 1180px);
+  margin-inline: auto;
+}
 
-    <div class="author-info">
-      <img src="asad2.jpg" alt="Asad Ullah" class="author-img" />
-      <div>
-        <p><b>By:</b> Asad Ullah | Developer</p>
-        <p class="blog-date">Published on October 9, 2025 • 8 min read</p>
-      </div>
-    </div>
-
-    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" alt="Responsive Web Design" class="blog-banner" />
-
-    <p>
-      Responsive Web Design (RWD) is a foundational concept in modern web development.  
-      It ensures your website looks stunning on every screen — mobile, tablet, or desktop.  
-      In this article, we’ll dive into techniques that help developers build layouts that adapt beautifully.
-    </p>
-
-    <h2>1. The Need for Responsive Design</h2>
-    <p>
-      Over 60% of users browse the web on mobile devices.  
-      Google’s algorithm now prioritizes mobile-first websites, so responsive design directly affects your SEO and user retention.
-    </p>
-
-    <h2>2. Flexible Layouts with Flexbox & Grid</h2>
-    <p>
-      Avoid fixed-width designs. Instead, use percentage-based or relative units.  
-      CSS Flexbox and Grid are built for responsive layouts.
-    </p>
-    <pre><code>.container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-}</code></pre>
-
-    <h2>3. Mobile-First Media Queries</h2>
-    <p>
-      Always start designing for mobile screens and scale up.
-    </p>
-    <pre><code>@media (min-width: 768px) {
-  .navbar {
-    justify-content: space-between;
+@media (min-width: 768px) {
+  .container {
+    width: min(100% - 40px, 1180px);
   }
 }</code></pre>
-
-    <h2>4. Responsive Typography & Images</h2>
-    <p>
-      Use the <code>clamp()</code> function for scalable text and <code>max-width: 100%</code> for images.
-    </p>
-    <pre><code>h1 {
-  font-size: clamp(1.8rem, 4vw, 3rem);
+        <h2>Use flexible layout systems</h2>
+        <p>CSS Grid and Flexbox solve different layout problems. Use Grid for two-dimensional page structure and Flexbox for one-dimensional rows or columns.</p>
+        <pre><code>.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
 }</code></pre>
+        <h2>Scale typography and media</h2>
+        <p>Use relative units, fluid type, and images that can shrink within their containers. Avoid fixed widths that create horizontal overflow.</p>
+        <pre><code>h1 {
+  font-size: clamp(2.4rem, 7vw, 5.8rem);
+}
 
-    <h2>5. Testing & Tools</h2>
-    <p>
-      Use Chrome DevTools, Responsively App, or BrowserStack to test across real devices.
-    </p>
+img {
+  max-width: 100%;
+  height: auto;
+}</code></pre>
+        <h2>Test real breakpoints</h2>
+        <p>Breakpoints should follow content needs rather than a list of exact device sizes. Test narrow screens, zoomed text, landscape orientation, and keyboard navigation.</p>
+        <h2>Final checklist</h2>
+        <ul class="feature-list"><li><i class="fa-solid fa-circle-check"></i>No horizontal scrolling</li><li><i class="fa-solid fa-circle-check"></i>Readable text without zooming</li><li><i class="fa-solid fa-circle-check"></i>Touch targets remain usable</li><li><i class="fa-solid fa-circle-check"></i>Images and media scale correctly</li></ul>
+        <div class="article-share">
+          <strong>Share this article</strong>
+          <button class="btn btn-ghost btn-small" type="button" data-share><i class="fa-solid fa-share-nodes"></i> Share</button>
+          <button class="btn btn-ghost btn-small" type="button" data-copy-link><i class="fa-solid fa-link"></i> Copy link</button>
+        </div>
+      </div>
+    </article>
 
-    <p><b>Conclusion:</b> Responsive design builds trust and ensures accessibility.  
-      Remember — it’s not just about fitting screens, it’s about creating experiences.</p>
-
-    
-
-    <a href="index.html#blog" class="back-link">← Back to Blog</a>
-  </section>
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-heading center"><span class="eyebrow">Continue reading</span><h2>Related articles</h2></div>
+        <div class="related-grid">
+          <a class="card" href="blog2.html"><h3>Top 10 JavaScript Tricks for Developers</h3><p>Modern patterns for cleaner JavaScript.</p></a>
+          <a class="card" href="blog3.html"><h3>Website Performance Optimization</h3><p>Practical ways to reduce loading delays.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
 </body>
 </html>

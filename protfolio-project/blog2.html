@@ -1,85 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Top 10 JavaScript Tricks for Developers | Asad Ullah</title>
-  <meta name="description" content="Asad Edu Hub - Empowering Learning with Innovative Solutions">
-    <meta name="keywords" content="Asad Edu Hub, Education, Learning, Courses, Online Learning">
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 10 JavaScript Tricks for Developers | ASAD EDU_HUB</title>
+  <meta name="description" content="Learn modern JavaScript patterns including destructuring, optional chaining, async functions, debounce, and cleaner data handling.">
+  <link rel="canonical" href="https://asad-edu-hub.netlify.app/blog/javascript-tricks">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Top 10 JavaScript Tricks for Developers">
+  <meta property="og:description" content="Modern JavaScript patterns for cleaner and more maintainable code.">
+  <meta property="og:url" content="https://asad-edu-hub.netlify.app/blog/javascript-tricks">
+  <meta property="og:image" content="https://asad-edu-hub.netlify.app/NeuroX-ai.png">
   <link rel="icon" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
 </head>
 <body>
-  <section class="blog-detail container">
-    <h1>Top 10 JavaScript Tricks for Developers</h1>
-
-    <div class="author-info">
-      <img src="asad2.jpg" alt="Asad Ullah" class="author-img" />
-      <div>
-        <p><b>By:</b> Asad Ullah | Developer</p>
-        <p class="blog-date">Published on October 9, 2025 • 9 min read</p>
-      </div>
-    </div>
-
-    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="JavaScript Tips" class="blog-banner" />
-
-    <p>
-      JavaScript continues to evolve — and so should your coding style.  
-      Whether you’re a beginner or a professional, mastering modern JavaScript tricks can make your code cleaner, faster, and more readable.
-    </p>
-
-    <h2>1. Destructuring for Cleaner Code</h2>
-    <pre><code>const user = { name: "Asad", role: "Developer" };
-const { name, role } = user;</code></pre>
-
-    <h2>2. Default Parameters</h2>
-    <pre><code>function greet(name = "Guest") {
-  console.log(`Hello, ${name}!`);
+  <div class="page-loader" data-page-loader aria-hidden="true"><div class="loader-ring"></div></div>
+  <div data-site-header></div>
+  <main id="main-content">
+    <article class="blog-detail container">
+      <header class="article-header reveal">
+        <span class="eyebrow">JavaScript</span>
+        <h1>Top 10 JavaScript Tricks for Developers</h1>
+        <div class="article-author">
+          <img src="asad2.jpg" alt="Asad Ullah" width="48" height="48" loading="lazy">
+          <span>By Asad Ullah · October 9, 2025 · 9 min read</span>
+        </div>
+      </header>
+      <img class="article-banner reveal" src="NeuroX-ai.png" alt="JavaScript application interface" width="1200" height="750" loading="lazy">
+      <div class="article-body reveal">
+        <p>Modern JavaScript offers concise patterns that improve readability when used with care. The goal is not to make code shorter at any cost; it is to make intent easier to understand.</p>
+        <h2>1. Destructuring</h2>
+        <pre><code>const { name, role } = user;</code></pre>
+        <h2>2. Default parameters</h2>
+        <pre><code>function greet(name = "Guest") {
+  return `Hello, ${name}!`;
 }</code></pre>
-
-    <h2>3. Template Literals for Readability</h2>
-    <pre><code>console.log(`Welcome back, ${user.name}!`);</code></pre>
-
-    <h2>4. Optional Chaining</h2>
-    <pre><code>const city = user?.address?.city ?? "Unknown";</code></pre>
-
-    <h2>5. Spread & Rest Operators</h2>
-    <pre><code>const arr = [1,2,3];
-const newArr = [...arr, 4];</code></pre>
-
-    <h2>6. Short-Circuit Evaluation</h2>
-    <pre><code>const username = inputName || "Anonymous";</code></pre>
-
-    <h2>7. Async/Await for Cleaner Async Code</h2>
-    <pre><code>async function getData() {
-  const res = await fetch("/api");
-  const data = await res.json();
-  console.log(data);
+        <h2>3. Template literals</h2>
+        <pre><code>const message = `Welcome back, ${user.name}!`;</code></pre>
+        <h2>4. Optional chaining</h2>
+        <pre><code>const city = user?.address?.city ?? "Unknown";</code></pre>
+        <h2>5. Spread and rest</h2>
+        <pre><code>const nextItems = [...items, newItem];
+const [first, ...remaining] = nextItems;</code></pre>
+        <h2>6. Short-circuit defaults</h2>
+        <pre><code>const label = inputLabel || "Untitled";</code></pre>
+        <h2>7. Async/await</h2>
+        <pre><code>async function loadData() {
+  const response = await fetch("/api/data");
+  if (!response.ok) throw new Error("Request failed");
+  return response.json();
 }</code></pre>
-
-    <h2>8. Debounce Function</h2>
-    <p>Used to control how often a function executes (great for search boxes):</p>
-    <pre><code>function debounce(fn, delay) {
+        <h2>8. Debounce</h2>
+        <pre><code>function debounce(callback, delay) {
   let timer;
   return (...args) => {
     clearTimeout(timer);
-    timer = setTimeout(() => fn(...args), delay);
+    timer = setTimeout(() => callback(...args), delay);
   };
 }</code></pre>
+        <h2>9. Object property shorthand</h2>
+        <pre><code>const name = "Asad";
+const role = "Developer";
+const profile = { name, role };</code></pre>
+        <h2>10. Clear error handling</h2>
+        <p>Prefer explicit checks and meaningful error messages. Concise syntax should never hide a failed request or invalid input.</p>
+        <div class="article-share">
+          <strong>Share this article</strong>
+          <button class="btn btn-ghost btn-small" type="button" data-share><i class="fa-solid fa-share-nodes"></i> Share</button>
+          <button class="btn btn-ghost btn-small" type="button" data-copy-link><i class="fa-solid fa-link"></i> Copy link</button>
+        </div>
+      </div>
+    </article>
 
-    <h2>9. Console Styling</h2>
-    <pre><code>console.log("%cHello Asad!", "color:#00bcd4; font-size:18px");</code></pre>
-
-    <h2>10. Object Property Shorthand</h2>
-    <pre><code>const name = "Asad", role = "Developer";
-const dev = { name, role };</code></pre>
-
-    <p><b>Conclusion:</b> These JS tips aren’t just shortcuts — they reflect a developer’s mindset for clean and efficient code.
-    Always stay curious, and keep experimenting!</p>
-
-    
-
-    <a href="index.html#blog" class="back-link">← Back to Blog</a>
-  </section>
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-heading center"><span class="eyebrow">Continue reading</span><h2>Related articles</h2></div>
+        <div class="related-grid">
+          <a class="card" href="blog1.html"><h3>Mastering Responsive Web Design</h3><p>Build layouts for every screen size.</p></a>
+          <a class="card" href="blog3.html"><h3>Website Performance Optimization</h3><p>Practical ways to reduce loading delays.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
 </body>
 </html>

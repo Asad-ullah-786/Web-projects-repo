@@ -1,78 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Website Performance Optimization | Asad Ullah</title>
-  <meta name="description" content="Asad Edu Hub - Empowering Learning with Innovative Solutions">
-    <meta name="keywords" content="Asad Edu Hub, Education, Learning, Courses, Online Learning">
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Performance Optimization | ASAD EDU_HUB</title>
+  <meta name="description" content="Improve website loading performance with image optimization, caching, lazy loading, code splitting, and measurement.">
+  <link rel="canonical" href="https://asad-edu-hub.netlify.app/blog/website-performance">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Website Performance Optimization">
+  <meta property="og:description" content="Practical performance improvements for faster, more reliable pages.">
+  <meta property="og:url" content="https://asad-edu-hub.netlify.app/blog/website-performance">
+  <meta property="og:image" content="https://asad-edu-hub.netlify.app/e-com.png">
   <link rel="icon" href="icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+  <script src="index.js" defer></script>
 </head>
 <body>
-  <section class="blog-detail container">
-    <h1>Website Performance Optimization</h1>
-
-    <div class="author-info">
-      <img src="asad2.jpg" alt="Asad Ullah" class="author-img" />
-      <div>
-        <p><b>By:</b> Asad Ullah | Developer</p>
-        <p class="blog-date">Published on October 9, 2025 • 7 min read</p>
+  <div class="page-loader" data-page-loader aria-hidden="true"><div class="loader-ring"></div></div>
+  <div data-site-header></div>
+  <main id="main-content">
+    <article class="blog-detail container">
+      <header class="article-header reveal">
+        <span class="eyebrow">Performance</span>
+        <h1>Website Performance Optimization</h1>
+        <div class="article-author">
+          <img src="asad2.jpg" alt="Asad Ullah" width="48" height="48" loading="lazy">
+          <span>By Asad Ullah · October 9, 2025 · 7 min read</span>
+        </div>
+      </header>
+      <img class="article-banner reveal" src="e-com.png" alt="E-commerce interface performance example" width="1200" height="750" loading="lazy">
+      <div class="article-body reveal">
+        <p>Performance optimization is a continuous process. It begins by measuring real loading behavior, identifying the largest delays, and changing only the parts that produce measurable improvement.</p>
+        <h2>Optimize images</h2>
+        <p>Images are often the largest page resources. Use modern formats, appropriate dimensions, responsive sources, and lazy loading for content below the fold.</p>
+        <pre><code>&lt;img src="profile.webp"
+     width="430"
+     height="430"
+     loading="lazy"
+     alt="Profile"&gt;</code></pre>
+        <h2>Reduce unnecessary JavaScript</h2>
+        <p>Load only the code required for the current page. Avoid large animation libraries when CSS or a few focused JavaScript functions can provide the behavior.</p>
+        <h2>Use browser caching</h2>
+        <p>Static assets should use cache headers appropriate for their update frequency. A long cache duration is useful for versioned files that rarely change.</p>
+        <pre><code>Cache-Control: public, max-age=31536000</code></pre>
+        <h2>Load below-the-fold content carefully</h2>
+        <p>Lazy loading can reduce initial work, but it should not delay essential content. Keep critical text and layout in the first render.</p>
+        <h2>Measure and compare</h2>
+        <p>Use browser performance tools and Lighthouse to establish a baseline. Measure first contentful paint, largest contentful paint, interaction responsiveness, and cumulative layout shift.</p>
+        <h2>Practical order</h2>
+        <ul class="feature-list"><li><i class="fa-solid fa-circle-check"></i>Compress and resize images</li><li><i class="fa-solid fa-circle-check"></i>Remove unused CSS and scripts</li><li><i class="fa-solid fa-circle-check"></i>Set explicit image dimensions</li><li><i class="fa-solid fa-circle-check"></i>Use caching and lazy loading</li><li><i class="fa-solid fa-circle-check"></i>Measure after each change</li></ul>
+        <div class="article-share">
+          <strong>Share this article</strong>
+          <button class="btn btn-ghost btn-small" type="button" data-share><i class="fa-solid fa-share-nodes"></i> Share</button>
+          <button class="btn btn-ghost btn-small" type="button" data-copy-link><i class="fa-solid fa-link"></i> Copy link</button>
+        </div>
       </div>
-    </div>
+    </article>
 
-    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Performance Optimization" class="blog-banner" />
-
-    <p>
-      Performance optimization is the hidden weapon of great developers.  
-      A website that loads in under 2 seconds keeps users engaged, improves conversions, and ranks better on search engines.  
-      Let’s explore some practical techniques.
-    </p>
-
-    <h2>1. Compress and Optimize Images</h2>
-    <p>
-      Use tools like <b>TinyPNG</b>, <b>ImageOptim</b>, or <b>Squoosh</b> to reduce image size.  
-      Modern formats like <code>WebP</code> or <code>AVIF</code> load much faster.
-    </p>
-
-    <h2>2. Minify and Bundle Your Code</h2>
-    <p>
-      Tools like <b>Vite</b> or <b>Webpack</b> can bundle and compress assets, reducing HTTP requests and file sizes.
-    </p>
-
-    <h2>3. Enable Browser Caching</h2>
-    <p>
-      Cache static resources with proper headers:
-    </p>
-    <pre><code>Cache-Control: public, max-age=31536000</code></pre>
-
-    <h2>4. Lazy Loading and Code Splitting</h2>
-    <p>
-      Only load assets when needed. Use <code>loading="lazy"</code> for images and dynamic imports for scripts.
-    </p>
-
-    <h2>5. Use a CDN</h2>
-    <p>
-      Content Delivery Networks (like Cloudflare or Vercel) serve content from the nearest location — cutting down latency.
-    </p>
-
-    <h2>6. Optimize Fonts and Third-party Scripts</h2>
-    <pre><code>@font-face {
-  font-display: swap;
-}</code></pre>
-    <p>Load only the fonts you need, and delay analytics scripts.</p>
-
-    <h2>7. Measure Performance</h2>
-    <p>
-      Use <b>Google Lighthouse</b> or <b>GTmetrix</b> to analyze performance and fix bottlenecks.
-    </p>
-
-    <p><b>Conclusion:</b> Performance optimization is not a one-time task — it’s a habit.  
-      Every millisecond matters when it comes to creating a smooth, professional experience.</p>
-
-   
-
-    <a href="index.html#blog" class="back-link">← Back to Blog</a>
-  </section>
+    <section class="section section--tint">
+      <div class="container">
+        <div class="section-heading center"><span class="eyebrow">Continue reading</span><h2>Related articles</h2></div>
+        <div class="related-grid">
+          <a class="card" href="blog1.html"><h3>Mastering Responsive Web Design</h3><p>Build layouts for every screen size.</p></a>
+          <a class="card" href="blog2.html"><h3>Top 10 JavaScript Tricks for Developers</h3><p>Modern patterns for cleaner JavaScript.</p></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div data-site-footer></div>
 </body>
 </html>
