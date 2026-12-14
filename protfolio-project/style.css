@@ -613,11 +613,29 @@ p {
 }
 
 .profile-full {
-  height: auto;
+  width: 92%;
+  height: 92%;
   max-height: none;
   object-fit: contain;
+  object-position: center bottom;
   background: transparent;
   box-shadow: none;
+}
+
+.profile-circle {
+  display: grid;
+  width: min(100%, 520px);
+  aspect-ratio: 1;
+  margin-inline: auto;
+  place-items: end center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 72% 22%, rgba(109, 93, 252, 0.32), transparent 32%),
+    radial-gradient(circle at 25% 82%, rgba(25, 198, 163, 0.22), transparent 34%),
+    linear-gradient(145deg, #172033, #222e48);
+  border: 3px solid rgba(109, 93, 252, 0.58);
+  border-radius: 50%;
+  box-shadow: var(--shadow-lg);
 }
 
 .split-copy h2 {
