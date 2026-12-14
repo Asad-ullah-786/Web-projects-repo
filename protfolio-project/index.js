@@ -444,6 +444,16 @@ function initLoader() {
   window.setTimeout(() => loader.classList.add("hidden"), 380);
 }
 
+function initInitialScroll() {
+  if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+  }
+  if (!window.location.hash) {
+    window.scrollTo(0, 0);
+    window.addEventListener("pageshow", () => window.scrollTo(0, 0), { once: true });
+  }
+}
+
 function courseCard(course) {
   return `
     <article class="course-card" data-course-card data-category="${escapeHtml(course.category)}" data-level="${escapeHtml(course.level)}">
@@ -763,6 +773,7 @@ function init() {
   initCounters();
   initBackToTop();
   initLoader();
+  initInitialScroll();
   renderFeaturedCourses();
   initCourseListing();
   initCourseDetail();
