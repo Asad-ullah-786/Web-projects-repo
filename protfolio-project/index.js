@@ -1,5 +1,5 @@
 const SITE = {
-  name: "ASAD EDU_HUB",
+  name: "ASAD EDU HUB",
   formEndpoint: "https://formspree.io/f/xrbkbqpa",
   email: "asadullahrajpoot101@gmail.com",
   phone: "+92 322 4574772",
@@ -200,9 +200,9 @@ function renderHeader() {
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="index.html" aria-label="ASAD EDU_HUB home">
+        <a class="brand" href="index.html" aria-label="ASAD EDU HUB home">
           <span class="brand-mark">${icon("fa-solid fa-code")}</span>
-          <span class="brand-name">ASAD EDU_HUB<span>Learn · Build · Grow</span></span>
+          <span class="brand-name">ASAD EDU HUB<span>Learn · Build · Grow</span></span>
         </a>
         <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
           ${links.map(([href, label]) => `<a class="nav-link ${page === href ? "active" : ""}" href="${href}">${label}</a>`).join("")}
@@ -226,7 +226,7 @@ function renderFooter() {
           <div>
             <a class="brand" href="index.html">
               <span class="brand-mark">${icon("fa-solid fa-code")}</span>
-              <span class="brand-name">ASAD EDU_HUB<span>Learn · Build · Grow</span></span>
+              <span class="brand-name">ASAD EDU HUB<span>Learn · Build · Grow</span></span>
             </a>
             <p>Educational resources and practical web development work by Asad Ullah.</p>
             <div class="social-links">
@@ -263,7 +263,7 @@ function renderFooter() {
           </div>
         </div>
         <div class="footer-bottom">
-          <span>© ${new Date().getFullYear()} ASAD EDU_HUB. All rights reserved.</span>
+          <span>© ${new Date().getFullYear()} ASAD EDU HUB. All rights reserved.</span>
         </div>
       </div>
     </footer>
@@ -517,7 +517,7 @@ function initCourseDetail() {
     mount.innerHTML = `<div class="empty-state"><h2>Course not found</h2><p>The requested course is not available. Explore the course library instead.</p><a class="btn btn-primary" href="courses.html">Browse courses</a></div>`;
     return;
   }
-  document.title = `${course.title} | ASAD EDU_HUB`;
+  document.title = `${course.title} | ASAD EDU HUB`;
   const canonical = document.querySelector('link[rel="canonical"]');
   if (canonical) canonical.href = `https://asad-edu-hub.netlify.app/courses/${course.slug}`;
   const ogUrl = document.querySelector('meta[property="og:url"]');
