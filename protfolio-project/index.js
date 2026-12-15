@@ -264,7 +264,6 @@ function renderFooter() {
         </div>
         <div class="footer-bottom">
           <span>© ${new Date().getFullYear()} ASAD EDU_HUB. All rights reserved.</span>
-          <span>Built with semantic HTML, CSS, and JavaScript.</span>
         </div>
       </div>
     </footer>
