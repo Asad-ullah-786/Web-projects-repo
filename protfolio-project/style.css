@@ -598,6 +598,12 @@ p {
   box-shadow: var(--shadow-lg);
 }
 
+.research-illustration {
+  object-fit: contain;
+  border-radius: 0;
+  box-shadow: none;
+}
+
 .profile-full {
   width: 92%;
   height: 92%;
